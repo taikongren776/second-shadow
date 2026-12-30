@@ -1,0 +1,28 @@
+{
+  "topology": {
+    "vertices": 44,
+    "edges": 64,
+    "longitudinal": 42,
+    "ribs": 22,
+    "zeros": 12,
+    "valid": true
+  },
+  "samples": 1000,
+  "rigidEdgeChecks": 64000,
+  "maxError": {
+    "length": 2.6645352591003757e-15,
+    "radial": 1.7763568394002505e-15,
+    "formula": 1.2878587085651816e-14,
+    "xy": 7.216449660063518e-16,
+    "xz": 3.1086244689504383e-15
+  },
+  "depth": [
+    10.075000000000001,
+    13.925
+  ],
+  "clipPlanes": [
+    0.1,
+    40
+  ],
+  "exactRoundTrip": true
+}

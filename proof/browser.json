@@ -1,0 +1,95 @@
+{
+  "browser": "159.0.8154.113",
+  "offline": true,
+  "network": [],
+  "errors": [],
+  "webgl": {
+    "checks": [
+      {
+        "theta": 0,
+        "probes": 4888,
+        "maxCenter": 0.6918738681959631,
+        "missing": 0,
+        "extra": 0,
+        "outside": 0.3915576934814453,
+        "inside": 0
+      },
+      {
+        "theta": 45,
+        "probes": 7324,
+        "maxCenter": 0.6918558732910418,
+        "missing": 0,
+        "extra": 0,
+        "outside": 0.3869519829750061,
+        "inside": 0
+      },
+      {
+        "theta": 90,
+        "probes": 6441,
+        "maxCenter": 0.6658364075680524,
+        "missing": 0,
+        "extra": 0,
+        "outside": 0.37153926491737366,
+        "inside": 0
+      }
+    ],
+    "identicalPNG": true,
+    "mouseKeyboardPlayback": true
+  },
+  "contextLoss": "canvas, 45°",
+  "canvas": {
+    "checks": [
+      {
+        "theta": 0,
+        "probes": 4888,
+        "maxCenter": 0.6918738681959631,
+        "missing": 0,
+        "extra": 0,
+        "outside": 0.3500310778617859,
+        "inside": 0
+      },
+      {
+        "theta": 45,
+        "probes": 7324,
+        "maxCenter": 0.6918558732910418,
+        "missing": 0,
+        "extra": 0,
+        "outside": 0.36595475673675537,
+        "inside": 0
+      },
+      {
+        "theta": 90,
+        "probes": 6441,
+        "maxCenter": 0.6658364075680524,
+        "missing": 0,
+        "extra": 0,
+        "outside": 0.32826218008995056,
+        "inside": 0
+      }
+    ],
+    "identicalPNG": true,
+    "mouseKeyboardPlayback": true
+  },
+  "touch": {
+    "simulated": true,
+    "dpr": 1.5,
+    "stage": true,
+    "slider": true,
+    "buttons": true
+  },
+  "lowPower": true,
+  "lifecycle": {
+    "simulated": true,
+    "noHiddenTime": true,
+    "manualPauseRetained": true
+  },
+  "demo": {
+    "elapsedMs": 10002.89999999986,
+    "projectionFrames": 1200,
+    "firstMotion": 2002.699999999907,
+    "cityAt": 7002.899999999907,
+    "replayAt": 9002.699999999906,
+    "ended": true
+  },
+  "reducedMotion": true
+}

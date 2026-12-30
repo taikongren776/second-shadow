@@ -1,0 +1,4 @@
+node_modules/
+.playwright-cli/
+output/playwright/previews/
+output/playwright/visibility.mjs
